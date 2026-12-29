@@ -7,3 +7,5 @@ Compares two job offers side by side on pay, growth, location, and terms, using 
 Run `/offer-comparator` followed by both offers' details — or just say "Compare these two offers".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
